@@ -1,6 +1,6 @@
 import streamlit as st          
 st.set_page_config(
-    page_title="Badminton Info",
+    page_title="lakshya sen",
     page_icon="logo.png",
     layout="wide"
     )
