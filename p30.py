@@ -195,6 +195,6 @@ with tab3:
             st.success("thank you")
 
 with tab4:
-    st.video("https://youtu.be/Z9_QVfLUKMk?si=Lds3g7L3-M86GjOA")
-    st.video("https://youtu.be/mNzKBvd_kpo?si=_cqqILxuWDq_o6wf")
-    st.video("https://youtu.be/Dt7_8CsN_4E?si=oaMIiJn8xUY6BA7A")
+    st.video("https://youtu.be/Z9_QVfLUKMk?si=Lds3g7L3-M86GjOA", width=450)
+    st.video("https://youtu.be/mNzKBvd_kpo?si=_cqqILxuWDq_o6wf", width=450)
+    st.video("https://youtu.be/Dt7_8CsN_4E?si=oaMIiJn8xUY6BA7A", width=450)
